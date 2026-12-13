@@ -1,1 +1,598 @@
-[]
+[
+  {
+    "season": 95,
+    "type": "総力戦",
+    "boss": "ホド",
+    "terrain": "屋内",
+    "rank": 78
+  },
+  {
+    "season": 94,
+    "type": "総力戦",
+    "boss": "悪夢急行",
+    "terrain": "屋内",
+    "rank": 852
+  },
+  {
+    "season": 93,
+    "type": "総力戦",
+    "boss": "ドラム缶ガニ",
+    "terrain": "市街地",
+    "rank": 406
+  },
+  {
+    "season": 92,
+    "type": "総力戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋内",
+    "rank": 588
+  },
+  {
+    "season": 91,
+    "type": "総力戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 1363
+  },
+  {
+    "season": 90,
+    "type": "総力戦",
+    "boss": "グレゴリオ",
+    "terrain": "屋内",
+    "rank": 103
+  },
+  {
+    "season": 89,
+    "type": "総力戦",
+    "boss": "ドラム缶ガニ",
+    "terrain": "市街地",
+    "rank": 3950
+  },
+  {
+    "season": 88,
+    "type": "総力戦",
+    "boss": "KAITEN FX Mk.0",
+    "terrain": "市街地",
+    "rank": 1371
+  },
+  {
+    "season": 87,
+    "type": "総力戦",
+    "boss": "ゴズ",
+    "terrain": "屋外",
+    "rank": 6949
+  },
+  {
+    "season": 86,
+    "type": "総力戦",
+    "boss": "ビナー",
+    "terrain": "屋外",
+    "rank": 4909
+  },
+  {
+    "season": 85,
+    "type": "総力戦",
+    "boss": "ホバークラフト",
+    "terrain": "屋外",
+    "rank": 1634
+  },
+  {
+    "season": 84,
+    "type": "総力戦",
+    "boss": "クロカゲ",
+    "terrain": "市街地",
+    "rank": 3243
+  },
+  {
+    "season": 83,
+    "type": "総力戦",
+    "boss": "イェソド",
+    "terrain": "市街地",
+    "rank": 2289
+  },
+  {
+    "season": 82,
+    "type": "総力戦",
+    "boss": "ゲブラ",
+    "terrain": "屋外",
+    "rank": 352
+  },
+  {
+    "season": 81,
+    "type": "総力戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋外",
+    "rank": 1132
+  },
+  {
+    "season": 80,
+    "type": "総力戦",
+    "boss": "ホド",
+    "terrain": "市街地",
+    "rank": 2015
+  },
+  {
+    "season": 79,
+    "type": "総力戦",
+    "boss": "ゴズ",
+    "terrain": "屋内",
+    "rank": 17637
+  },
+  {
+    "season": 78,
+    "type": "総力戦",
+    "boss": "ゲブラ",
+    "terrain": "屋外",
+    "rank": 11002
+  },
+  {
+    "season": 77,
+    "type": "総力戦",
+    "boss": "グレゴリオ",
+    "terrain": "屋内",
+    "rank": 24342
+  },
+  {
+    "season": 76,
+    "type": "総力戦",
+    "boss": "ホバークラフト",
+    "terrain": "屋外",
+    "rank": 17371
+  },
+  {
+    "season": 75,
+    "type": "総力戦",
+    "boss": "クロカゲ",
+    "terrain": "市街地",
+    "rank": 10142
+  },
+  {
+    "season": 74,
+    "type": "総力戦",
+    "boss": "ゲブラ",
+    "terrain": "屋外",
+    "rank": 15574
+  },
+  {
+    "season": 73,
+    "type": "総力戦",
+    "boss": "ホバークラフト",
+    "terrain": "屋外",
+    "rank": 48343
+  },
+  {
+    "season": 72,
+    "type": "総力戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 87199
+  },
+  {
+    "season": 71,
+    "type": "総力戦",
+    "boss": "グレゴリオ",
+    "terrain": "屋内",
+    "rank": 51160
+  },
+  {
+    "season": 70,
+    "type": "総力戦",
+    "boss": "KAITEN FX Mk.0",
+    "terrain": "市街地",
+    "rank": 106310
+  },
+  {
+    "season": 69,
+    "type": "総力戦",
+    "boss": "シロクロ",
+    "terrain": "屋内",
+    "rank": 99065
+  },
+  {
+    "season": 68,
+    "type": "総力戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋外",
+    "rank": 158473
+  },
+  {
+    "season": 67,
+    "type": "総力戦",
+    "boss": "ビナー",
+    "terrain": "屋外",
+    "rank": 129820
+  },
+  {
+    "season": 66,
+    "type": "総力戦",
+    "boss": "ゴズ",
+    "terrain": "屋内",
+    "rank": 281462
+  },
+  {
+    "season": 65,
+    "type": "総力戦",
+    "boss": "ホド",
+    "terrain": "市街地",
+    "rank": 263078
+  },
+  {
+    "season": 64,
+    "type": "総力戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋内",
+    "rank": 329142
+  },
+  {
+    "season": 39,
+    "type": "大決戦",
+    "boss": "ゴズ",
+    "terrain": "屋内",
+    "rank": 96,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 38,
+    "type": "大決戦",
+    "boss": "ゲブラ",
+    "terrain": "屋外",
+    "rank": 355,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 37,
+    "type": "大決戦",
+    "boss": "シロクロ",
+    "terrain": "市街地",
+    "rank": 54,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 36,
+    "type": "大決戦",
+    "boss": "ビナー",
+    "terrain": "屋外",
+    "rank": 260,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 35,
+    "type": "大決戦",
+    "boss": "ホド",
+    "terrain": "屋内",
+    "rank": 398,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 34,
+    "type": "大決戦",
+    "boss": "ホバークラフト",
+    "terrain": "屋外",
+    "rank": 568,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 33,
+    "type": "大決戦",
+    "boss": "クロカゲ",
+    "terrain": "市街地",
+    "rank": 275,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 32,
+    "type": "大決戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋外",
+    "rank": 206,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 31,
+    "type": "大決戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 1946,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 30,
+    "type": "大決戦",
+    "boss": "シロクロ",
+    "terrain": "市街地",
+    "rank": 5956,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 29,
+    "type": "大決戦",
+    "boss": "KAITEN FX Mk.0",
+    "terrain": "市街地",
+    "rank": 4209,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 28,
+    "type": "大決戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 949,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 27,
+    "type": "大決戦",
+    "boss": "シロクロ",
+    "terrain": "屋内",
+    "rank": 322,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 26,
+    "type": "大決戦",
+    "boss": "ケセド",
+    "terrain": "屋外",
+    "rank": 357,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 25,
+    "type": "大決戦",
+    "boss": "ビナー",
+    "terrain": "市街地",
+    "rank": 294,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 24,
+    "type": "大決戦",
+    "boss": "KAITEN FX Mk.0",
+    "terrain": "屋外",
+    "rank": 19273,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 23,
+    "type": "大決戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 14673,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 22,
+    "type": "大決戦",
+    "boss": "シロクロ",
+    "terrain": "屋内",
+    "rank": 16958,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 21,
+    "type": "大決戦",
+    "boss": "ケセド",
+    "terrain": "屋内",
+    "rank": 14745,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 20,
+    "type": "大決戦",
+    "boss": "ビナー",
+    "terrain": "屋外",
+    "rank": 48080,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 19,
+    "type": "大決戦",
+    "boss": "グレゴリオ",
+    "terrain": "屋内",
+    "rank": 26661,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 18,
+    "type": "大決戦",
+    "boss": "KAITEN FX Mk.0",
+    "terrain": "市街地",
+    "rank": 93323,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 17,
+    "type": "大決戦",
+    "boss": "ビナー",
+    "terrain": "市街地",
+    "rank": 73761,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 16,
+    "type": "大決戦",
+    "boss": "ケセド",
+    "terrain": "屋外",
+    "rank": 121120,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 15,
+    "type": "大決戦",
+    "boss": "クロカゲ",
+    "terrain": "市街地",
+    "rank": 100123,
+    "armor": [
+      "軽装備",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 14,
+    "type": "大決戦",
+    "boss": "ペロロジラ",
+    "terrain": "屋外",
+    "rank": 67416,
+    "armor": [
+      "重装甲",
+      "特殊装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 13,
+    "type": "大決戦",
+    "boss": "ゴズ",
+    "terrain": "屋外",
+    "rank": 63727,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 12,
+    "type": "大決戦",
+    "boss": "シロクロ",
+    "terrain": "屋内",
+    "rank": 202917,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "弾力装甲"
+    ]
+  },
+  {
+    "season": 11,
+    "type": "大決戦",
+    "boss": "ホバークラフト",
+    "terrain": "屋外",
+    "rank": 178755,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 10,
+    "type": "大決戦",
+    "boss": "ヒエロニムス",
+    "terrain": "市街地",
+    "rank": 307227,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  },
+  {
+    "season": 9,
+    "type": "大決戦",
+    "boss": "グレゴリオ",
+    "terrain": "屋内",
+    "rank": 290612,
+    "armor": [
+      "軽装備",
+      "重装甲",
+      "特殊装甲"
+    ]
+  }
+]
