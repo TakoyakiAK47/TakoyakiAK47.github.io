@@ -6,3 +6,13 @@ th:last-child,td:last-child{text-align:center}
 
 /* Raid record banners */
 .cover.raid{background:linear-gradient(#10182b55,#10182b99),url("souriki.jpg") center/contain no-repeat,#29345e}.cover.assault{background:linear-gradient(#10182b55,#10182b99),url("daiketsu.jpg") center/contain no-repeat,#29345e}.cover.raid,.cover.assault{aspect-ratio:16/9;color:#fff;text-shadow:0 2px 5px #000,0 0 12px #000}.cover.raid:before,.cover.assault:before{display:none}.cover.raid strong,.cover.assault strong{font-size:clamp(40px,6vw,64px);font-weight:900}
+
+/* Rank tier colors */
+td[data-rank-band="p1"]{background:#51218c;color:#fff;text-align:center;font-weight:700}
+td[data-rank-band="p2"]{background:#7950ba;color:#fff;text-align:center;font-weight:700}
+td[data-rank-band="p3"]{background:#ad8cde;color:#211238;text-align:center;font-weight:700}
+td[data-rank-band="p4"]{background:#d2b9f0;color:#39245c;text-align:center;font-weight:700}
+td[data-rank-band="p5"]{background:#ede2fa;color:#50366e;text-align:center;font-weight:700}
+td[data-rank-band="gold"]{background:#f5d77b;color:#72500b;text-align:center;font-weight:700}
+td[data-rank-band="silver"]{background:#dce1e8;color:#414c5e;text-align:center;font-weight:700}
+td[data-rank-band="bronze"]{background:#d6a17e;color:#57321c;text-align:center;font-weight:700}
