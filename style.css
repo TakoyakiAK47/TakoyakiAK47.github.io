@@ -22,3 +22,6 @@ td[data-rank-band="bronze"]{background:#d6a17e;color:#57321c;text-align:center;f
 
 /* Remove decorative tape above profile name */
 .identity:before{display:none}
+
+/* Hide season counts on record cards */
+#count-raid,#count-assault{display:none}
