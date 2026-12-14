@@ -3,3 +3,6 @@
 th:last-child,td:last-child{text-align:center}
 
 .cover.screenshot{padding:0;background:#fff}.cover.screenshot:before{display:none}.cover.screenshot img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+
+/* Raid record banners */
+.cover.raid{background:linear-gradient(#10182b55,#10182b99),url("souriki.jpg") center/contain no-repeat,#29345e}.cover.assault{background:linear-gradient(#10182b55,#10182b99),url("daiketsu.jpg") center/contain no-repeat,#29345e}.cover.raid,.cover.assault{aspect-ratio:16/9;color:#fff;text-shadow:0 2px 5px #000,0 0 12px #000}.cover.raid:before,.cover.assault:before{display:none}.cover.raid strong,.cover.assault strong{font-size:clamp(40px,6vw,64px);font-weight:900}
